@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+qdrant-client
+sentence-transformers
+numpy
+pandas
+pydantic
